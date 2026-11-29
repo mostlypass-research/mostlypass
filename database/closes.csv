@@ -521,3 +521,15 @@ snapshot_ts,label,event_id,commence_time,home_team,away_team,book,book_ts,market
 2026-11-24T00:43:13Z,close,3a60ed1d20004aa4d4772b2c1a2272e7,2026-11-24T01:15:00Z,Washington Commanders,Cincinnati Bengals,pinnacle,2026-11-24T00:43:00Z,spreads,Washington Commanders,-106,6.5,31.8,0.2,safety
 2026-11-24T00:43:13Z,close,3a60ed1d20004aa4d4772b2c1a2272e7,2026-11-24T01:15:00Z,Washington Commanders,Cincinnati Bengals,pinnacle,2026-11-24T00:43:00Z,totals,Over,-102,54.0,31.8,0.2,safety
 2026-11-24T00:43:13Z,close,3a60ed1d20004aa4d4772b2c1a2272e7,2026-11-24T01:15:00Z,Washington Commanders,Cincinnati Bengals,pinnacle,2026-11-24T00:43:00Z,totals,Under,-110,54.0,31.8,0.2,safety
+2026-11-29T21:14:37Z,close,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,Arizona Cardinals,Washington Commanders,pinnacle,2026-11-29T21:14:34Z,h2h,Arizona Cardinals,235,,10.4,0.1,final
+2026-11-29T21:14:37Z,close,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,Arizona Cardinals,Washington Commanders,pinnacle,2026-11-29T21:14:34Z,h2h,Washington Commanders,-270,,10.4,0.1,final
+2026-11-29T21:14:37Z,close,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,Arizona Cardinals,Washington Commanders,pinnacle,2026-11-29T21:14:34Z,spreads,Arizona Cardinals,-115,6.5,10.4,0.1,final
+2026-11-29T21:14:37Z,close,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,Arizona Cardinals,Washington Commanders,pinnacle,2026-11-29T21:14:34Z,spreads,Washington Commanders,104,-6.5,10.4,0.1,final
+2026-11-29T21:14:37Z,close,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,Arizona Cardinals,Washington Commanders,pinnacle,2026-11-29T21:14:34Z,totals,Over,-114,41.5,10.4,0.1,final
+2026-11-29T21:14:37Z,close,69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,Arizona Cardinals,Washington Commanders,pinnacle,2026-11-29T21:14:34Z,totals,Under,101,41.5,10.4,0.1,final
+2026-11-29T21:14:37Z,close,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,San Francisco 49ers,Seattle Seahawks,pinnacle,2026-11-29T21:14:34Z,h2h,San Francisco 49ers,-104,,10.4,0.1,final
+2026-11-29T21:14:37Z,close,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,San Francisco 49ers,Seattle Seahawks,pinnacle,2026-11-29T21:14:34Z,h2h,Seattle Seahawks,-106,,10.4,0.1,final
+2026-11-29T21:14:37Z,close,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,San Francisco 49ers,Seattle Seahawks,pinnacle,2026-11-29T21:14:34Z,spreads,San Francisco 49ers,-111,1.0,10.4,0.1,final
+2026-11-29T21:14:37Z,close,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,San Francisco 49ers,Seattle Seahawks,pinnacle,2026-11-29T21:14:34Z,spreads,Seattle Seahawks,101,-1.0,10.4,0.1,final
+2026-11-29T21:14:37Z,close,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,San Francisco 49ers,Seattle Seahawks,pinnacle,2026-11-29T21:14:34Z,totals,Over,-111,40.0,10.4,0.1,final
+2026-11-29T21:14:37Z,close,d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,San Francisco 49ers,Seattle Seahawks,pinnacle,2026-11-29T21:14:34Z,totals,Under,-101,40.0,10.4,0.1,final
