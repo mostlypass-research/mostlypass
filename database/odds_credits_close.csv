@@ -1018,3 +1018,5 @@ ts,endpoint,remaining,used,last
 2026-12-02T11:42:41Z,events,500,0,0
 2026-12-02T21:23:54Z,events,500,0,0
 2026-12-03T15:47:18Z,events,497,3,0
+2026-12-04T00:59:23Z,events,497,3,0
+2026-12-04T00:59:23Z,odds:close,494,6,3
