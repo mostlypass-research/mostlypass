@@ -539,3 +539,15 @@ snapshot_ts,label,event_id,commence_time,home_team,away_team,book,book_ts,market
 2026-12-04T00:59:23Z,close,06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,pinnacle,2026-12-04T00:59:12Z,spreads,Los Angeles Rams,-108,-1.0,15.6,0.2,safety
 2026-12-04T00:59:23Z,close,06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,pinnacle,2026-12-04T00:59:12Z,totals,Over,-110,43.0,15.6,0.2,safety
 2026-12-04T00:59:23Z,close,06e52a676b516186989e3b181a37c8a7,2026-12-04T01:15:00Z,Los Angeles Rams,Kansas City Chiefs,pinnacle,2026-12-04T00:59:12Z,totals,Under,-102,43.0,15.6,0.2,safety
+2026-12-06T21:11:21Z,close,4116dbff75ab7957b69c2152f204b74d,2026-12-06T21:25:00Z,New England Patriots,Buffalo Bills,pinnacle,2026-12-06T21:11:10Z,h2h,Buffalo Bills,-374,,13.7,0.2,final
+2026-12-06T21:11:21Z,close,4116dbff75ab7957b69c2152f204b74d,2026-12-06T21:25:00Z,New England Patriots,Buffalo Bills,pinnacle,2026-12-06T21:11:10Z,h2h,New England Patriots,314,,13.7,0.2,final
+2026-12-06T21:11:21Z,close,4116dbff75ab7957b69c2152f204b74d,2026-12-06T21:25:00Z,New England Patriots,Buffalo Bills,pinnacle,2026-12-06T21:11:10Z,spreads,Buffalo Bills,103,-8.5,13.7,0.2,final
+2026-12-06T21:11:21Z,close,4116dbff75ab7957b69c2152f204b74d,2026-12-06T21:25:00Z,New England Patriots,Buffalo Bills,pinnacle,2026-12-06T21:11:10Z,spreads,New England Patriots,-114,8.5,13.7,0.2,final
+2026-12-06T21:11:21Z,close,4116dbff75ab7957b69c2152f204b74d,2026-12-06T21:25:00Z,New England Patriots,Buffalo Bills,pinnacle,2026-12-06T21:11:10Z,totals,Over,-118,44.5,13.7,0.2,final
+2026-12-06T21:11:21Z,close,4116dbff75ab7957b69c2152f204b74d,2026-12-06T21:25:00Z,New England Patriots,Buffalo Bills,pinnacle,2026-12-06T21:11:10Z,totals,Under,105,44.5,13.7,0.2,final
+2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,h2h,Carolina Panthers,249,,13.7,0.2,final
+2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,h2h,Minnesota Vikings,-288,,13.7,0.2,final
+2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,spreads,Carolina Panthers,-117,7.0,13.7,0.2,final
+2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,spreads,Minnesota Vikings,106,-7.0,13.7,0.2,final
+2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,totals,Over,-116,44.5,13.7,0.2,final
+2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,totals,Under,103,44.5,13.7,0.2,final
