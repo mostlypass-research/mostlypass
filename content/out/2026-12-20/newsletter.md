@@ -1,0 +1,56 @@
+# Mostly Pass: NFL Week 15 research, 2026-12-20
+
+*Most games aren't bets.* Today's card: **0 BET · 5 LEAN · 8 PASS** across 13 games. All signals are PAPER, timestamped before kickoff, and graded automatically against the Pinnacle close.
+
+## Bets
+
+None. Our model has not beaten NFL closing lines out of sample, so it is not allowed to call anything a bet. What follows is research.
+
+## Where the model disagrees on the spread (paper signals)
+
+- Broncos -7 +103 (pinnacle): Pinnacle fair +108, model -135, would clear the BET bar at -120 or better
+- Lions +4 -108 (betrivers): Pinnacle fair -108, model -134, would clear the BET bar at -118 or better
+- Dolphins +13.5 -105 (betmgm): Pinnacle fair -103, model -125, would clear the BET bar at -111 or better
+- Browns +2.5 -104 (lowvig): Pinnacle fair +101, model -117, would clear the BET bar at -103 or better
+- Panthers +3.5 +100 (lowvig): Pinnacle fair -101, model -112, would clear the BET bar at +101 or better
+
+## Every game: market vs model
+
+| Game | Pinnacle spread (home) | Model spread (home) | Gap (pts) | Verdict |
+| --- | --- | --- | --- | --- |
+| Bengals @ Panthers | +3.5 | +2.5 | +1 | LEAN |
+| Browns @ Giants | -2.5 | -1.2 | -1.3 | LEAN |
+| Dolphins @ Packers | -13.5 | -11.6 | -1.9 | LEAN |
+| Broncos @ Raiders | +7 | +9.6 | -2.6 | LEAN |
+| Lions @ Vikings | -4 | -1.5 | -2.5 | LEAN |
+| Jaguars @ Texans | -4 | +2.4 | -6.4 | PASS |
+| Ravens @ Steelers | -2.5 | -7 | +4.5 | PASS |
+| Colts @ Titans | -1 | +2.8 | -3.8 | PASS |
+| Falcons @ Commanders | -5.5 | -5.6 | +0.1 | PASS |
+| Saints @ Buccaneers | -7 | -6.8 | -0.2 | PASS |
+| Jets @ Cardinals | +5 | -1.2 | +6.2 | PASS |
+| Cowboys @ Rams | -3.5 | -8.4 | +4.9 | PASS |
+| Patriots @ Chiefs | -10.5 | -3.1 | -7.4 | PASS |
+
+## Why we're passing
+
+Falcons @ Commanders: Pinnacle has Commanders -5.5; our model makes it -5.6. The best model edge on either side of the spread is -0.0%, under the 1.5% bar for even a paper signal. The price is fair, so not betting is the default.
+
+## When the model is probably wrong
+
+A big gap between our model and the sharp market usually means the model is missing information, such as a quarterback change or an injury, not that we found a mispricing. These games are automatic passes:
+
+- Jaguars @ Texans: market -4, model +2.4 (gap -6.4 pts)
+- Ravens @ Steelers: market -2.5, model -7 (gap +4.5 pts)
+- Colts @ Titans: market -1, model +2.8 (gap -3.8 pts)
+- Jets @ Cardinals: market +5, model -1.2 (gap +6.2 pts)
+- Cowboys @ Rams: market -3.5, model -8.4 (gap +4.9 pts)
+- Patriots @ Chiefs: market -10.5, model -3.1 (gap -7.4 pts)
+
+## The record
+
+BET: none (the model has not earned BETs) · LEAN paper signals: 3-1-0, mean CLV n/a (n=0)
+
+---
+How this works: https://mostlypass.pages.dev/methodology/ · Every row: https://mostlypass.pages.dev/record/record.csv
+Research, not betting advice. Paper signals only. 21+. Gambling problem? Call 1-800-GAMBLER.
