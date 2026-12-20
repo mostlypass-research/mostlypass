@@ -599,3 +599,21 @@ snapshot_ts,label,event_id,commence_time,home_team,away_team,book,book_ts,market
 2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,spreads,New York Giants,-106,-2.5,24.9,0.1,safety
 2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,totals,Over,-111,40.5,24.9,0.1,safety
 2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,totals,Under,-102,40.5,24.9,0.1,safety
+2026-12-20T20:45:27Z,close,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,pinnacle,2026-12-20T20:45:23Z,h2h,Arizona Cardinals,179,,19.6,0.1,safety
+2026-12-20T20:45:27Z,close,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,pinnacle,2026-12-20T20:45:23Z,h2h,New York Jets,-202,,19.6,0.1,safety
+2026-12-20T20:45:27Z,close,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,pinnacle,2026-12-20T20:45:23Z,spreads,Arizona Cardinals,-117,5.0,19.6,0.1,safety
+2026-12-20T20:45:27Z,close,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,pinnacle,2026-12-20T20:45:23Z,spreads,New York Jets,106,-5.0,19.6,0.1,safety
+2026-12-20T20:45:27Z,close,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,pinnacle,2026-12-20T20:45:23Z,totals,Over,-101,43.5,19.6,0.1,safety
+2026-12-20T20:45:27Z,close,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,pinnacle,2026-12-20T20:45:23Z,totals,Under,-111,43.5,19.6,0.1,safety
+2026-12-20T20:45:27Z,close,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,pinnacle,2026-12-20T20:45:23Z,h2h,Dallas Cowboys,182,,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,pinnacle,2026-12-20T20:45:23Z,h2h,Los Angeles Rams,-205,,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,pinnacle,2026-12-20T20:45:23Z,spreads,Dallas Cowboys,105,3.5,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,pinnacle,2026-12-20T20:45:23Z,spreads,Los Angeles Rams,-116,-3.5,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,pinnacle,2026-12-20T20:45:23Z,totals,Over,-106,51.5,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,pinnacle,2026-12-20T20:45:23Z,totals,Under,-106,51.5,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,h2h,Denver Broncos,-284,,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,h2h,Las Vegas Raiders,246,,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,spreads,Denver Broncos,102,-7.0,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,spreads,Las Vegas Raiders,-113,7.0,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,totals,Over,-110,44.5,39.5,0.1,safety
+2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,totals,Under,-102,44.5,39.5,0.1,safety
