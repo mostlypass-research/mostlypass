@@ -551,3 +551,51 @@ snapshot_ts,label,event_id,commence_time,home_team,away_team,book,book_ts,market
 2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,spreads,Minnesota Vikings,106,-7.0,13.7,0.2,final
 2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,totals,Over,-116,44.5,13.7,0.2,final
 2026-12-06T21:11:21Z,close,c186c605febd6370b292469c9151cfb3,2026-12-06T21:25:00Z,Minnesota Vikings,Carolina Panthers,pinnacle,2026-12-06T21:11:10Z,totals,Under,103,44.5,13.7,0.2,final
+2026-12-20T17:40:04Z,close,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,pinnacle,2026-12-20T17:39:58Z,h2h,Baltimore Ravens,127,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,pinnacle,2026-12-20T17:39:58Z,h2h,Pittsburgh Steelers,-141,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,pinnacle,2026-12-20T17:39:58Z,spreads,Baltimore Ravens,100,2.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,pinnacle,2026-12-20T17:39:58Z,spreads,Pittsburgh Steelers,-110,-2.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,pinnacle,2026-12-20T17:39:58Z,totals,Over,-109,39.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,pinnacle,2026-12-20T17:39:58Z,totals,Under,-103,39.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,pinnacle,2026-12-20T17:39:58Z,h2h,Carolina Panthers,177,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,pinnacle,2026-12-20T17:39:58Z,h2h,Cincinnati Bengals,-199,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,pinnacle,2026-12-20T17:39:58Z,spreads,Carolina Panthers,100,3.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,pinnacle,2026-12-20T17:39:58Z,spreads,Cincinnati Bengals,-110,-3.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,pinnacle,2026-12-20T17:39:58Z,totals,Over,-102,56.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,pinnacle,2026-12-20T17:39:58Z,totals,Under,-110,56.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,pinnacle,2026-12-20T17:39:58Z,h2h,Green Bay Packers,-865,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,pinnacle,2026-12-20T17:39:58Z,h2h,Miami Dolphins,639,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,pinnacle,2026-12-20T17:39:58Z,spreads,Green Bay Packers,-103,-13.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,pinnacle,2026-12-20T17:39:58Z,spreads,Miami Dolphins,-107,13.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,pinnacle,2026-12-20T17:39:58Z,totals,Over,102,45.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,pinnacle,2026-12-20T17:39:58Z,totals,Under,-114,45.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,pinnacle,2026-12-20T17:39:58Z,h2h,Houston Texans,-204,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,pinnacle,2026-12-20T17:39:58Z,h2h,Jacksonville Jaguars,181,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,pinnacle,2026-12-20T17:39:58Z,spreads,Houston Texans,-105,-4.0,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,pinnacle,2026-12-20T17:39:58Z,spreads,Jacksonville Jaguars,-105,4.0,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,pinnacle,2026-12-20T17:39:58Z,totals,Over,-108,40.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,pinnacle,2026-12-20T17:39:58Z,totals,Under,-104,40.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,pinnacle,2026-12-20T17:39:58Z,h2h,Indianapolis Colts,113,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,pinnacle,2026-12-20T17:39:58Z,h2h,Tennessee Titans,-125,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,pinnacle,2026-12-20T17:39:58Z,spreads,Indianapolis Colts,105,1.0,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,pinnacle,2026-12-20T17:39:58Z,spreads,Tennessee Titans,-115,-1.0,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,pinnacle,2026-12-20T17:39:58Z,totals,Over,-101,47.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,pinnacle,2026-12-20T17:39:58Z,totals,Under,-112,47.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,pinnacle,2026-12-20T17:39:58Z,h2h,New Orleans Saints,247,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,pinnacle,2026-12-20T17:39:58Z,h2h,Tampa Bay Buccaneers,-286,,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,pinnacle,2026-12-20T17:39:58Z,spreads,New Orleans Saints,-118,7.0,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,pinnacle,2026-12-20T17:39:58Z,spreads,Tampa Bay Buccaneers,107,-7.0,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,pinnacle,2026-12-20T17:39:58Z,totals,Over,-102,43.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,pinnacle,2026-12-20T17:39:58Z,totals,Under,-110,43.5,19.9,0.1,safety
+2026-12-20T17:40:04Z,close,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:05:00Z,Washington Commanders,Atlanta Falcons,pinnacle,2026-12-20T17:39:58Z,h2h,Atlanta Falcons,219,,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:05:00Z,Washington Commanders,Atlanta Falcons,pinnacle,2026-12-20T17:39:58Z,h2h,Washington Commanders,-251,,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:05:00Z,Washington Commanders,Atlanta Falcons,pinnacle,2026-12-20T17:39:58Z,spreads,Atlanta Falcons,-107,5.5,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:05:00Z,Washington Commanders,Atlanta Falcons,pinnacle,2026-12-20T17:39:58Z,spreads,Washington Commanders,-103,-5.5,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:05:00Z,Washington Commanders,Atlanta Falcons,pinnacle,2026-12-20T17:39:58Z,totals,Over,-103,43.5,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:05:00Z,Washington Commanders,Atlanta Falcons,pinnacle,2026-12-20T17:39:58Z,totals,Under,-109,43.5,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,h2h,Cleveland Browns,122,,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,h2h,New York Giants,-135,,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,spreads,Cleveland Browns,-104,2.5,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,spreads,New York Giants,-106,-2.5,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,totals,Over,-111,40.5,24.9,0.1,safety
+2026-12-20T17:40:04Z,close,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:05:00Z,New York Giants,Cleveland Browns,pinnacle,2026-12-20T17:39:58Z,totals,Under,-102,40.5,24.9,0.1,safety
