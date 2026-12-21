@@ -1,0 +1,23 @@
+MODE: LIVE
+DATE: 2026-12-21   NFL Week 15
+
+TODAY
+BET: 0   LEAN: 0   PASS: 1
+
+TOP SIGNAL (PASS, PAPER):
+  Patriots ML +540 at fanduel
+MARKET: Pinnacle vig-free +462 (17.8%)
+MODEL:  +145 (40.9%)   edge 25.3%   BET bar at +164 or better
+POLYMARKET: n/a
+
+BACKTEST GATE: CLOSED (BET impossible)
+MODEL WARNINGS: 
+  - New England Patriots +10.5: model 71% vs market 50%; gap too large, likely missing info (QB/injury); forced PASS
+DATA WARNINGS: None
+ODDS API CREDITS LEFT: 431
+VALIDATION: PASS
+CONTENT: READY (newsletter, 3 X posts, short: yes)
+RECORD: BET: none (the model has not earned BETs) · LEAN paper signals: 3-1-0, mean CLV n/a (n=0)
+SHORT (review only, not posted anywhere): https://github.com/mostlypass-research/mostlypass/raw/main/content/out/2026-12-21/short.mp4
+
+STATUS: AWAITING APPROVAL. Comment exactly  approve  on this issue to publish. Do nothing to hold.

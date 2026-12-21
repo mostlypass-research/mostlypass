@@ -1,0 +1,9 @@
+{
+ "mode": "LIVE",
+ "created_utc": "2026-12-21T21:13:21Z",
+ "errors": [],
+ "warnings": [],
+ "model_warnings": [
+  "New England Patriots +10.5: model 71% vs market 50%; gap too large, likely missing info (QB/injury); forced PASS"
+ ]
+}
