@@ -1,0 +1,12 @@
+{
+ "mode": "LIVE",
+ "created_utc": "2026-12-24T18:43:54Z",
+ "errors": [],
+ "warnings": [],
+ "model_warnings": [
+  "Chicago Bears -3.5: model 59% vs market 47%; gap too large, likely missing info (QB/injury); forced PASS",
+  "New England Patriots +2.5: model 74% vs market 48%; gap too large, likely missing info (QB/injury); forced PASS",
+  "Pittsburgh Steelers +3: model 69% vs market 52%; gap too large, likely missing info (QB/injury); forced PASS",
+  "Jacksonville Jaguars -3.5: model 60% vs market 50%; gap too large, likely missing info (QB/injury); forced PASS"
+ ]
+}
