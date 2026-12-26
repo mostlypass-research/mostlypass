@@ -1,0 +1,26 @@
+MODE: LIVE
+DATE: 2026-12-26   NFL Week 16
+
+TODAY
+BET: 0   LEAN: 7   PASS: 5
+
+TOP SIGNAL (LEAN, PAPER):
+  Jaguars -3.5 -110 at pinnacle
+MARKET: Pinnacle vig-free -103 (50.8%)
+MODEL:  -151 (60.1%)   edge 7.7%   BET bar at -133 or better
+POLYMARKET: n/a
+
+BACKTEST GATE: CLOSED (BET impossible)
+MODEL WARNINGS: 
+  - New England Patriots +3: model 75% vs market 53%; gap too large, likely missing info (QB/injury); forced PASS
+  - Pittsburgh Steelers +3: model 69% vs market 52%; gap too large, likely missing info (QB/injury); forced PASS
+  - Atlanta Falcons +3: model 59% vs market 48%; gap too large, likely missing info (QB/injury); forced PASS
+  - Indianapolis Colts +10: model 64% vs market 52%; gap too large, likely missing info (QB/injury); forced PASS
+DATA WARNINGS: None
+ODDS API CREDITS LEFT: 416
+VALIDATION: PASS
+CONTENT: READY (newsletter, 5 X posts, short: yes)
+RECORD: BET: none (the model has not earned BETs) · LEAN paper signals: 3-1-0, mean CLV n/a (n=0)
+SHORT (review only, not posted anywhere): https://github.com/mostlypass-research/mostlypass/raw/main/content/out/2026-12-26/short.mp4
+
+STATUS: AWAITING APPROVAL. Comment exactly  approve  on this issue to publish. Do nothing to hold.
