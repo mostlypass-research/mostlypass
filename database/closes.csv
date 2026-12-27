@@ -617,3 +617,9 @@ snapshot_ts,label,event_id,commence_time,home_team,away_team,book,book_ts,market
 2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,spreads,Las Vegas Raiders,-113,7.0,39.5,0.1,safety
 2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,totals,Over,-110,44.5,39.5,0.1,safety
 2026-12-20T20:45:27Z,close,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,pinnacle,2026-12-20T20:45:23Z,totals,Under,-102,44.5,39.5,0.1,safety
+2026-12-27T01:01:40Z,close,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-27T01:05:00Z,Minnesota Vikings,Washington Commanders,pinnacle,2026-12-27T00:59:52Z,h2h,Minnesota Vikings,-325,,3.3,1.8,final
+2026-12-27T01:01:40Z,close,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-27T01:05:00Z,Minnesota Vikings,Washington Commanders,pinnacle,2026-12-27T00:59:52Z,h2h,Washington Commanders,277,,3.3,1.8,final
+2026-12-27T01:01:40Z,close,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-27T01:05:00Z,Minnesota Vikings,Washington Commanders,pinnacle,2026-12-27T00:59:52Z,spreads,Minnesota Vikings,105,-7.5,3.3,1.8,final
+2026-12-27T01:01:40Z,close,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-27T01:05:00Z,Minnesota Vikings,Washington Commanders,pinnacle,2026-12-27T00:59:52Z,spreads,Washington Commanders,-116,7.5,3.3,1.8,final
+2026-12-27T01:01:40Z,close,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-27T01:05:00Z,Minnesota Vikings,Washington Commanders,pinnacle,2026-12-27T00:59:52Z,totals,Over,-101,42.0,3.3,1.8,final
+2026-12-27T01:01:40Z,close,cf5cefa5556bcd0156bd394171ef6c8e,2026-12-27T01:05:00Z,Minnesota Vikings,Washington Commanders,pinnacle,2026-12-27T00:59:52Z,totals,Under,-111,42.0,3.3,1.8,final
