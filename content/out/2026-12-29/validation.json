@@ -1,0 +1,13 @@
+{
+ "mode": "LIVE",
+ "created_utc": "2026-12-29T19:57:12Z",
+ "errors": [],
+ "warnings": [],
+ "model_warnings": [
+  "Arizona Cardinals +5.5: model 62% vs market 50%; gap too large, likely missing info (QB/injury); forced PASS",
+  "New York Giants +3: model 60% vs market 46%; gap too large, likely missing info (QB/injury); forced PASS",
+  "Jacksonville Jaguars -7: model 56% vs market 46%; gap too large, likely missing info (QB/injury); forced PASS",
+  "Pittsburgh Steelers -1: model 68% vs market 52%; gap too large, likely missing info (QB/injury); forced PASS",
+  "Atlanta Falcons +2.5: model 57% vs market 46%; gap too large, likely missing info (QB/injury); forced PASS"
+ ]
+}

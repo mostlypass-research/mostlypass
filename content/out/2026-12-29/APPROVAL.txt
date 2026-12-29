@@ -1,0 +1,27 @@
+MODE: LIVE
+DATE: 2026-12-29   NFL Week 17
+
+TODAY
+BET: 0   LEAN: 4   PASS: 12
+
+TOP SIGNAL (LEAN, PAPER):
+  Lions +4.5 -104 at pinnacle
+MARKET: Pinnacle vig-free +102 (49.5%)
+MODEL:  -129 (56.4%)   edge 5.4%   BET bar at -115 or better
+POLYMARKET: n/a
+
+BACKTEST GATE: CLOSED (BET impossible)
+MODEL WARNINGS: 
+  - Arizona Cardinals +5.5: model 62% vs market 50%; gap too large, likely missing info (QB/injury); forced PASS
+  - New York Giants +3: model 60% vs market 46%; gap too large, likely missing info (QB/injury); forced PASS
+  - Jacksonville Jaguars -7: model 56% vs market 46%; gap too large, likely missing info (QB/injury); forced PASS
+  - Pittsburgh Steelers -1: model 68% vs market 52%; gap too large, likely missing info (QB/injury); forced PASS
+  - Atlanta Falcons +2.5: model 57% vs market 46%; gap too large, likely missing info (QB/injury); forced PASS
+DATA WARNINGS: None
+ODDS API CREDITS LEFT: 404
+VALIDATION: PASS
+CONTENT: READY (newsletter, 5 X posts, short: yes)
+RECORD: BET: none (the model has not earned BETs) · LEAN paper signals: 3-1-0, mean CLV n/a (n=0)
+SHORT (review only, not posted anywhere): https://github.com/mostlypass-research/mostlypass/raw/main/content/out/2026-12-29/short.mp4
+
+STATUS: AWAITING APPROVAL. Comment exactly  approve  on this issue to publish. Do nothing to hold.
