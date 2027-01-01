@@ -1,0 +1,11 @@
+{
+ "mode": "LIVE",
+ "created_utc": "2027-01-01T19:52:09Z",
+ "errors": [],
+ "warnings": [],
+ "model_warnings": [
+  "Detroit Lions +5.5: model 59% vs market 49%; gap too large, likely missing info (QB/injury); forced PASS",
+  "New York Giants +2.5: model 58% vs market 47%; gap too large, likely missing info (QB/injury); forced PASS",
+  "Pittsburgh Steelers -2.5: model 64% vs market 52%; gap too large, likely missing info (QB/injury); forced PASS"
+ ]
+}
